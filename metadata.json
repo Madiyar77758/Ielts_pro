@@ -1,0 +1,7 @@
+{
+  "name": "IELTS Prep AI",
+  "description": "An AI-powered IELTS preparation platform with comprehensive assessment, personalized study plans, and an AI mentor.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
